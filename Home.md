@@ -1,0 +1,1 @@
+En la reunión que se ha celebrado el 19/10/21, se han capturado los posibles requisitos y casos de uso del enunciado de la práctica junto con una línea base provisional de la arquitectura de nuestro proyecto.

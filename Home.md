@@ -1,0 +1,5 @@
+# Acta nº1
+Primera reunión: En la reunión que se ha celebrado el 19/10/21, se han capturado los posibles requisitos y casos de uso del enunciado de la práctica junto con una línea base provisional de la arquitectura de nuestro proyecto.
+
+# Acta nº2
+Segunda reunión: En la reunión que se ha celebrado el 15/11/21, hemos catalogado los casos de uso por prioridad y estimado los tiempos de cada uno de ellos y también hemos realizado la planificación por iteraciones. En la siguiente reunión estableceremos un coste estimado al proyecto y un calendario de iteraciones.

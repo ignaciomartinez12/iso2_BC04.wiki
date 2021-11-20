@@ -3,3 +3,6 @@ Primera reunión: En la reunión que se ha celebrado el 19/10/21, se han captura
 
 # Acta nº2
 Segunda reunión: En la reunión que se ha celebrado el 15/11/21, hemos catalogado los casos de uso por prioridad y estimado los tiempos de cada uno de ellos y también hemos realizado la planificación por iteraciones. En la siguiente reunión estableceremos un coste estimado al proyecto y un calendario de iteraciones.
+
+# Acta nº3
+Tercera reunión: En la reunión que se ha celebrado el 20/11/21, hemos terminado la planificación y documentación de la práctica. Programamos la próxima reunión para el día 21/11/2021 donde realizaremos los diagramas de casos de uso. 

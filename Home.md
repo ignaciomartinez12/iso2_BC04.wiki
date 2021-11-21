@@ -1,0 +1,15 @@
+# ¡Bienvenido a la Wiki del equipo BC04!
+
+En esta wiki se encontrará como ha ido evolucionando el proyecto, desde la iteración 0 en la que se realiza la planificación con su documentación, hasta la última iteración que ha sido desplegada la aplicación.
+
+## ¿Quiénes somos?
+Los desarrolladores polivalentes que han realizado este proyecto son:
+* Arturo Gómez Jiménez
+* Jesús Sánchez Cambronero
+* Daniel Pérez Gallego
+* Ignacio Martínez Martín
+* Mateo Molina Campos
+* Ignacio Ramos López
+## ¿Qué encontrarás en esta Wiki? 
+
+<img src="https://github.com/ignaciomartinez12/iso2_BC04/wiki/Reuniones" alt="Reuniones"/>

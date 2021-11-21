@@ -8,4 +8,4 @@ Segunda reunión: En la reunión que se ha celebrado el 15/11/21, hemos cataloga
 Tercera reunión: En la reunión que se ha celebrado el 20/11/21, hemos terminado la planificación y documentación de la práctica. Programamos la próxima reunión para el día 21/11/2021 donde realizaremos los diagramas de casos de uso. 
 
 # Acta nº4
-Cuarta reunión: En la reunión que se ha celebrado el 21/11/21, hemos realizado el modelo de casos de uso en el que hay un diagrama de caso de uso por iteración y el diagrama general de todos los casos de uso. Programamos la próxima reunión para el día 22/11/2021 donde realizaremos el modelo de análisis.
+Cuarta reunión: En la reunión que se ha celebrado el 21/11/21, hemos realizado el modelo de casos de uso en el que hay un diagrama de caso de uso por iteración y el diagrama general de todos los casos de uso. Programamos la próxima reunión para el día 27/11/2021 donde realizaremos el modelo de análisis.

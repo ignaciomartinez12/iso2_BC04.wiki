@@ -9,3 +9,6 @@ Tercera reunión: En la reunión que se ha celebrado el 20/11/21, hemos terminad
 
 # Acta nº4
 Cuarta reunión: En la reunión que se ha celebrado el 21/11/21, hemos realizado el modelo de casos de uso en el que hay un diagrama de caso de uso por iteración y el diagrama general de todos los casos de uso. Programamos la próxima reunión para el día 27/11/2021 donde realizaremos el modelo de análisis.
+
+# Acta nº5
+Quinta reunión: En la reunión que se ha celebrado el 28/11/21, hemos realizado el modelo de análisis de caso de uso, en el que hay un diagrama de análisis por iteración y hemos empezado a realizar el modelo de clases de diseño. Programamos la próxima reunión para el día 29/11/2021 donde terminaremos el modelo de clases de diseño.

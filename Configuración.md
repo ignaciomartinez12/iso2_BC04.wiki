@@ -1,9 +1,9 @@
 # Gestión de configuración 
  ## **Introducción**
    - Propósito del plan 
-   - Determinar cuál es la versión de cada uno de los componentes.
-   - Determinar el proceso de cambios.
-   - Determinar la política de release.
+      - Determinar cuál es la versión de cada uno de los componentes.
+      - Determinar el proceso de cambios.
+      - Determinar la política de release.
    - Alcance del plan
    - Tener el control sobre cada una de las iteraciones y fases de los productos generados en estas y de los cambios surgidos, evaluados y aprobados.
    - Teniendo en cuenta todos los productos que vamos generando en cada iteración, tendremos en cuenta siempre las restricciones dadas por la duración del proyecto y por la capacidad organizativa del equipo.

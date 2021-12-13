@@ -17,9 +17,9 @@ Estas son las características básicas de calidad de nuestro proyecto:
 - **FIABILIDAD:** Debemos estar seguros de que el programa es fiable, ya que, al tratar temas delicados, muchas cosas dependen del programa. En resumen, el programa debe tener bajo control todas las funciones del mismo; subcaracterísticas:
 
    - **Madurez:** El programa debe satisfacer las necesidades para las que fue creado de una forma fiable.
-   - Disponibilidad: El sistema debe estar accesible en cualquier momento para que se puedan consultar los datos necesarios. (u otro tipo de funciones).
-   - Tolerancia a fallos: El  sistema debe operar de una forma correcta a pesar de la existencia de fallos.
-   - Recuperabilidad: El sistema debe recuperarse de forma hábil y correcta de los fallos que se puedan producir.
+   - **Disponibilidad:** El sistema debe estar accesible en cualquier momento para que se puedan consultar los datos necesarios. (u otro tipo de funciones).
+   - **Tolerancia a fallos:** El  sistema debe operar de una forma correcta a pesar de la existencia de fallos.
+   - **Recuperabilidad:** El sistema debe recuperarse de forma hábil y correcta de los fallos que se puedan producir.
 
 - **OTRAS SUBCARACTERÍSTICAS:** Las tres características anteriores, son las tres claves y la base de seguridad de nuestro programa, aún así, nos gustaría reseñar alguna subcaracterística más que dista de las tres generales:
 

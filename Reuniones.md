@@ -12,3 +12,6 @@ Cuarta reunión: En la reunión que se ha celebrado el 21/11/21, hemos realizado
 
 # Acta nº5
 Quinta reunión: En la reunión que se ha celebrado el 28/11/21, hemos realizado el modelo de análisis de caso de uso, en el que hay un diagrama de análisis por iteración y hemos empezado a realizar el modelo de clases de diseño. Programamos la próxima reunión para el día 29/11/2021 donde terminaremos el modelo de clases de diseño.
+
+# Acta nº6
+Sexta reunión: En la reunión que se ha celebrado el 13/12/21, hemos realizado la primera release del código del proyecto y hemos terminado con el diseño de la wiki. Programamos la próxima reunión para el día 17/12/2021. 

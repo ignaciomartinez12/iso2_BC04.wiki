@@ -5,15 +5,15 @@
       - Determinar el proceso de cambios.
       - Determinar la política de release.
    - Alcance del plan
-   - Tener el control sobre cada una de las iteraciones y fases de los productos generados en estas y de los cambios surgidos, evaluados y aprobados.
-   - Teniendo en cuenta todos los productos que vamos generando en cada iteración, tendremos en cuenta siempre las restricciones dadas por la duración del proyecto y por la capacidad organizativa del equipo.
-   - Realizar las modificaciones que el cliente ha pedido y aplicar las estrategias necesarias.
-   - Los procesos de la gestión del alcance del Proyecto está compuesto por varios procesos:
-     - Recopilar los requisitos.
-     - Definir el alcance.
-     - Crear la EDT.
-     - Validar el alcance.
-     - Controlar el alcance.
+      - Tener el control sobre cada una de las iteraciones y fases de los productos generados en estas y de los cambios surgidos, evaluados y aprobados.
+      - Teniendo en cuenta todos los productos que vamos generando en cada iteración, tendremos en cuenta siempre las restricciones dadas por la duración del proyecto y por la capacidad organizativa del equipo.
+      - Realizar las modificaciones que el cliente ha pedido y aplicar las estrategias necesarias.
+      - Los procesos de la gestión del alcance del Proyecto está compuesto por varios procesos:
+         - Recopilar los requisitos.
+         - Definir el alcance.
+         - Crear la EDT.
+         - Validar el alcance.
+         - Controlar el alcance.
 
 ## **Criterios para la identificación de los elementos de configuración a los cuales el CM será aplicado.**
 

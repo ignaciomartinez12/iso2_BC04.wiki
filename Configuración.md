@@ -1,5 +1,5 @@
 # Gestión de configuración 
- - **4.1 Introducción**
+ - **Introducción**
    - Propósito del plan 
    - Determinar cuál es la versión de cada uno de los componentes.
    - Determinar el proceso de cambios.

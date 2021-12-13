@@ -14,6 +14,8 @@ Los desarrolladores polivalentes que han realizado este proyecto son:
 
 ### [Reuniones](https://github.com/ignaciomartinez12/iso2_BC04/wiki/Reuniones)
 
+### [Planificación](https://github.com/ignaciomartinez12/iso2_BC04/wiki/Planificaci%C3%B3n)
+
 ### [Gestión de Configuración](https://github.com/ignaciomartinez12/iso2_BC04/wiki/Configuraci%C3%B3n)
 
 ### [Gestión de Calidad](https://github.com/ignaciomartinez12/iso2_BC04/wiki/Calidad)

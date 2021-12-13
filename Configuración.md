@@ -19,11 +19,11 @@
 
 Establecer una línea base de configuración en la que nuestro proyecto ha sido revisado y acordado, la cual sirve de base para futuros desarrollos. A partir de esta base se pueden crear ramificaciones para poder desarrollar características específicas. Estas ramas pueden dividirse en varios tipos:
 
-  - Master: Es la rama principal y siempre tiene código disponible para desplegar en el entorno de producción.
-  - Hotfix: Es la rama que contiene los defectos graves encontrados en la rama master. Los cambios realizados en esta rama se mezclan con la rama de desarrollo.
-  - Desarrollo: En esta rama se revisa el desarrollo y el mantenimiento del proyecto. A partir de esta rama se crean ramas de características.
-  - Característica: Se desarrollan las nuevas características y funcionalidades. Cuando se termina una nueva funcionalidad se une a la rama de desarrollo para liberarla en la siguiente versión.
-  - Release: Se realizan pruebas al proyecto y se corrigen defectos detectados. A esta rama se accede una vez se han corregido los defectos y se hayan introducido la funcionalidades necesarias para realizar una pre-versión.
+  - **Master**: Es la rama principal y siempre tiene código disponible para desplegar en el entorno de producción.
+  - **Hotfix**: Es la rama que contiene los defectos graves encontrados en la rama master. Los cambios realizados en esta rama se mezclan con la rama de desarrollo.
+  - **Desarrollo**: En esta rama se revisa el desarrollo y el mantenimiento del proyecto. A partir de esta rama se crean ramas de características.
+  - **Característica**: Se desarrollan las nuevas características y funcionalidades. Cuando se termina una nueva funcionalidad se une a la rama de desarrollo para liberarla en la siguiente versión.
+  - **Release**: Se realizan pruebas al proyecto y se corrigen defectos detectados. A esta rama se accede una vez se han corregido los defectos y se hayan introducido la funcionalidades necesarias para realizar una pre-versión.
 
 ## Limitaciones y suposiciones que afectan al plan
 
@@ -33,10 +33,10 @@ Dispondremos de un presupuesto ilimitado para realizar el proyecto. También, el
 
 ## Responsabilidades y autoridades del Plan
 
-- Gestor de configuración: gestiona la planificación, identificación, control, seguimiento y auditoría de todos los elementos de la configuración base. 
-- Coordinador de configuración: nos aseguraremos que todos los elementos de configuración están registrados de forma adecuada en la base de datos de configuración.
-- Responsable de elementos de configuración: nuestras prioridades dentro de los elementos de configuración serán asegurar que los elementos de configuración de los que es responsable están registrados en la base de datos de configuración con el estado y datos de configuración.
-- Gestor de cambio: evaluaremos el impacto y el riesgo de los cambios, para así asegurar que los responsables de los elementos de configuración actualizan los históricos de estos elementos con los cambios implementados.
+- **Gestor de configuración**: gestiona la planificación, identificación, control, seguimiento y auditoría de todos los elementos de la configuración base. 
+- **Coordinador de configuración**: nos aseguraremos que todos los elementos de configuración están registrados de forma adecuada en la base de datos de configuración.
+- **Responsable de elementos de configuración**: nuestras prioridades dentro de los elementos de configuración serán asegurar que los elementos de configuración de los que es responsable están registrados en la base de datos de configuración con el estado y datos de configuración.
+- **Gestor de cambio**: evaluaremos el impacto y el riesgo de los cambios, para así asegurar que los responsables de los elementos de configuración actualizan los históricos de estos elementos con los cambios implementados.
 
 ## Organización del proyecto
 - Usaremos una estructura organizacional del equipo, tendremos responsabilidades y obligaciones de los individuos involucrados en las actividades.

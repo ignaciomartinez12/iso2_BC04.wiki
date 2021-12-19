@@ -18,3 +18,6 @@ Sexta reunión: En la reunión que se ha celebrado el 13/12/21, hemos realizado 
 
 # Acta nº7
 Séptima reunión: En la reunión que se ha celebrado el 18/12/21, hemos empezado a realizar el testing del código de los 3 ejercicios del trabajo teórico 2. De momento tenemos problemas al realizar los informes en maven de los test hechos. Programamos la próxima reunión para el día 19/12/2021.
+
+# Acta nº8
+Octava reunión: En la reunión que se ha celebrado el 19/12/2021, hemos realizado los testing de los códigos de los ejercicios 1, 2 y 3. También hemos creado 3 ramas con las funcionalidades ver enfermedades, pacientes y campañas y las hemos mergeado a la rama main. Una vez hechas las funcionalidades hemos realizado una nueva release de nuestro proyecto.

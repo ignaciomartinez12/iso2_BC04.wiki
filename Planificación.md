@@ -11,3 +11,6 @@ Los casos de uso 1, 2 y 3 consideramos que son los más prioritarios ya que defi
 Hemos establecido una duración de 1 semana a la iteración cero que se corresponde con la fase de inicio y 3 jornadas a la iteración N correspondiente a la fase de transición.
 
 [Enlace a drive donde está la planificación, el PUD y el calendario](https://docs.google.com/spreadsheets/d/1q6GeoMe4EEWcXIPghq8jfmv_2-xMwbUmmtSOnAHJrvg/edit?usp=sharing)
+***
+[Capturas de Visual Paradigm](https://drive.google.com/drive/folders/1_S8i4LVljOWW-DCMOAqfjwYv9ecEb2cp?usp=sharing)
+***

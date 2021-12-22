@@ -21,3 +21,5 @@ Los desarrolladores polivalentes que han realizado este proyecto son:
 ### [Gestión de Calidad](https://github.com/ignaciomartinez12/iso2_BC04/wiki/Calidad)
 
 ### [Gestión de Testing](https://github.com/ignaciomartinez12/iso2_BC04/wiki/Testing)
+
+### [Autoevaluación y experiencias](https://github.com/ignaciomartinez12/iso2_BC04/wiki/Autoevaluaci%C3%B3n-y-experiencias)

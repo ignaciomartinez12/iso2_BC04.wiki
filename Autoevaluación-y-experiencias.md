@@ -9,3 +9,5 @@ Autoevaluación y experiencias
 **Daniel Pérez Gallego:** He tenido una experiencia buena trabajando con este equipo, hemos sido eficientes y productivos, ya que nos hemos ido repartiendo el trabajo equitativamente para así satisfacer las necesidades del proyecto y poder finalizarlo a tiempo. Personalmente, estoy orgulloso con el trabajo que he hecho, ya que he intentado siempre dar mi 100%.
 
 **Arturo Gómez Jiménez:** En cuanto al equipo de trabajo solo puedo decir cosas positivas, me he sentido muy a gusto trabajando con ellos, lo que me ha permitido poder aportar y ayudar en todo momento a mi equipo para realizar este proyecto. En general todos hemos estado a un gran nivel. 
+
+**Ignacio Ramos López:** Mi valoración del equipo es positiva , se ha repartido el trabajo entre todos correctamente, además que cada uno a podido aportar sus conocimientos y ayudar en todo momento. A nivel individual, creo que aportado positivamente al equipo , ayudando en todo lo que he podido y realizando las partes que se me han asignado en el tiempo acordado y de manera correcta.

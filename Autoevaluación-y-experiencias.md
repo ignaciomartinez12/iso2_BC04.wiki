@@ -5,3 +5,5 @@ Autoevaluación y experiencias
 **Mateo Molina:** En relación al trabajo en grupo, me he sentido cómodo y creo que entre todos hemos aportado un buen nivel para sacar adelante el proyecto; y, a nivel personal, creo que he aportado al grupo de una forma correcta para el desarrollo del proyecto aprovechando los campos en los que mejor capacidad tengo.
 
 **Jesús Sánchez Cambronero Campos:** La experiencia con los compañeros del grupo ha sido gratificante, cada uno de los miembros hemos aportado partes importantes al proyecto y en ningún momento hemos tenido discusiones o conflictos internos. A nivel personal, estoy satisfecho ya que creo que he aportado en todo lo que he podido.
+
+**Daniel Pérez Gallego:** He tenido una experiencia buena trabajando con este equipo, hemos sido eficientes y productivos, ya que nos hemos ido repartiendo el trabajo equitativamente para así satisfacer las necesidades del proyecto y poder finalizarlo a tiempo. Personalmente, estoy orgulloso con el trabajo que he hecho, ya que he intentado siempre dar mi 100%.

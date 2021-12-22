@@ -21,3 +21,6 @@ Séptima reunión: En la reunión que se ha celebrado el 18/12/21, hemos empezad
 
 # Acta nº8
 Octava reunión: En la reunión que se ha celebrado el 19/12/2021, hemos realizado los testing de los códigos de los ejercicios 1, 2 y 3. También hemos creado 3 ramas con las funcionalidades ver enfermedades, pacientes y campañas y las hemos mergeado a la rama main. Una vez hechas las funcionalidades hemos realizado una nueva release de nuestro proyecto.
+
+# Acta final
+Reunión final: En la reunión que se ha celebrado el 22/12/2021, hemos realizado los tres repositorios testing correspondientes a los ejercicios 1, 2 y 3 del trabajo teórico 2 y los hemos enlazado en la wiki. También hemos creado una página de autoevaluación en la wiki, en la que hemos escrito nuestras experiencias y evaluaciones, tanto a nivel grupal como individual.

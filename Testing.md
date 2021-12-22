@@ -1,4 +1,3 @@
-### Testing
 - El objetivo de este testing ha sido alcanzar una **cobertura general mayor igual a 80%.**
 
 - Para conseguir este objetivo hemos testeado que cada **decisión se cumpliese a true y a false** y así consiguiendo una **cobertura del 100%.**

@@ -7,3 +7,5 @@ Autoevaluación y experiencias
 **Jesús Sánchez Cambronero Campos:** La experiencia con los compañeros del grupo ha sido gratificante, cada uno de los miembros hemos aportado partes importantes al proyecto y en ningún momento hemos tenido discusiones o conflictos internos. A nivel personal, estoy satisfecho ya que creo que he aportado en todo lo que he podido.
 
 **Daniel Pérez Gallego:** He tenido una experiencia buena trabajando con este equipo, hemos sido eficientes y productivos, ya que nos hemos ido repartiendo el trabajo equitativamente para así satisfacer las necesidades del proyecto y poder finalizarlo a tiempo. Personalmente, estoy orgulloso con el trabajo que he hecho, ya que he intentado siempre dar mi 100%.
+
+**Arturo Gómez Jiménez:** En cuanto al equipo de trabajo solo puedo decir cosas positivas, me he sentido muy a gusto trabajando con ellos, lo que me ha permitido poder aportar y ayudar en todo momento a mi equipo para realizar este proyecto. En general todos hemos estado a un gran nivel. 
